@@ -37,7 +37,7 @@ You need Python 3.9 or newer and an internet connection for installing packages,
 
 1. **Get the project.** Download and unzip it, or clone the repository:
    ```bash
-   git clone https://github.com/adibshaikh0313/AI-Health-Assistant.git
+   git clone https://github.com/aradhyapundir/Med_Assist/edit
    cd AI-Health-Assistant
    ```
    If you downloaded a ZIP, open a terminal in the unzipped project folder instead.
